@@ -16,7 +16,19 @@ AI-powered documentation aggregation platform - Collect, organize and discover t
 
 ## Technical Articles
 
-*Articles coming soon! We publish new technical content regularly.*
+### [Top 10 Essential Developer Tools Every Programmer Should Know in 2026](https://github.com/niceyayale/docsall-web/wiki/top-10-essential-developer-tools-every-programmer-should-kno)
+
+2026-07-25 | Discover the most powerful developer tools that boost productivity in 2026, from code editors to security scanners and documentation aggregators.
+
+[Read full article →](https://niceyayale.github.io/docsall-web/blog/top-10-essential-developer-tools-every-programmer-should-kno.html)
+
+---
+
+### [Browser-Side PDF Processing: How WebAssembly Makes Privacy-First Document Tools Possible](https://github.com/niceyayale/docsall-web/wiki/browser-side-pdf-processing-how-webassembly-makes-privacy-fi)
+
+2026-07-25 | Deep dive into how modern browser-based PDF tools use WebAssembly and PDF.js to process documents locally without uploading files, and why this architecture matters for privacy.
+
+[Read full article →](https://niceyayale.github.io/docsall-web/blog/browser-side-pdf-processing-how-webassembly-makes-privacy-fi.html)
 
 ## Links
 
