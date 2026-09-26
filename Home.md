@@ -16,6 +16,14 @@ AI-powered documentation aggregation platform - Collect, organize and discover t
 
 ## Technical Articles
 
+### [Implementing Modern Documentation Search for Developer Portals](https://github.com/niceyayale/docsall-web/wiki/implementing-modern-documentation-search-for-developer-porta)
+
+2026-09-26 | 
+
+[Read full article →](https://niceyayale.github.io/docsall-web/blog/implementing-modern-documentation-search-for-developer-porta.html)
+
+---
+
 ### [Top 10 Essential Developer Tools Every Programmer Should Know in 2026](https://github.com/niceyayale/docsall-web/wiki/top-10-essential-developer-tools-every-programmer-should-kno)
 
 2026-07-25 | Discover the most powerful developer tools that boost productivity in 2026, from code editors to security scanners and documentation aggregators.
