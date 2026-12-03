@@ -177,7 +177,7 @@ Yes, hybrid search is highly recommended for technical documentation. Lexical se
 
 ## About DocsAll - AI Documentation Aggregator
 
-AI-powered documentation aggregation platform - Collect, organize and discover technical docs
+文档大全
 
 ## Links
 

@@ -4,7 +4,7 @@
 
 ## About
 
-AI-powered documentation aggregation platform - Collect, organize and discover technical docs
+文档大全
 
 ## Features
 
